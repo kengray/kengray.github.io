@@ -14,7 +14,7 @@ This notice covers grayscot.com, including the pages under grayscot.com/laroche-
 
 ## Who is responsible
 
-Ken Gray, Munich, Germany. Email: <{{ site.legal_email }}>
+Ken Gray, Neustadt an der Donau, Germany. Email: <{{ site.legal_email }}>
 
 ## What happens when you visit
 
@@ -32,7 +32,7 @@ We set no cookies of our own, and we show no advertising. Fonts are served from 
 
 ## If you email us
 
-We use your message and address to reply, and keep them only as long as needed for that.
+Email to addresses at grayscot.com is forwarded by Cloudflare to a Gmail mailbox run by Google, a US company ([Google privacy policy](https://policies.google.com/privacy)). We use your message and address to reply, and keep them only as long as needed for that.
 
 ## Links
 
@@ -46,7 +46,7 @@ You may ask for access, correction, deletion or restriction of your data, and fo
 
 Diese Erklärung gilt für grayscot.com einschließlich der Seiten unter grayscot.com/laroche-bluegrass-2026/.
 
-**Verantwortlich:** Ken Gray, München. E-Mail: <{{ site.legal_email }}>
+**Verantwortlich:** Ken Gray, Neustadt an der Donau. E-Mail: <{{ site.legal_email }}>
 
 **Hosting:** Die Website liegt bei GitHub Pages (GitHub, Inc., USA) und wird über Cloudflare (Cloudflare, Inc., USA) ausgeliefert. Beide verarbeiten technische Daten wie Ihre IP-Adresse, um die Seiten auszuliefern und zu schützen. GitHub gibt an, IP-Adressen von Besuchern aus Sicherheitsgründen zu protokollieren. Näheres in den oben verlinkten Datenschutzerklärungen.
 
@@ -60,7 +60,7 @@ Wir setzen keine eigenen Cookies und zeigen keine Werbung. Schriftarten werden v
 
 **Redaktion:** Die nur für Redakteure bestimmte Seite /admin lädt Software von unpkg.com und nutzt die Anmeldung über GitHub.
 
-**E-Mail:** Wir verwenden Ihre Nachricht und Adresse zur Beantwortung und speichern sie nur so lange wie dafür nötig.
+**E-Mail:** Nachrichten an Adressen unter grayscot.com leitet Cloudflare an ein Gmail-Postfach von Google (USA) weiter ([Datenschutzerklärung von Google](https://policies.google.com/privacy?hl=de)). Wir verwenden Ihre Nachricht und Adresse zur Beantwortung und speichern sie nur so lange wie dafür nötig.
 
 **Links:** Für verlinkte Websites gelten deren eigene Regeln.
 
