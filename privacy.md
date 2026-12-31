@@ -32,7 +32,7 @@ We set no cookies of our own, and we show no advertising. Fonts are served from 
 
 ## If you email us
 
-Email to addresses at grayscot.com is forwarded by Cloudflare to a Gmail mailbox run by Google, a US company ([Google privacy policy](https://policies.google.com/privacy)). We use your message and address to reply, and keep them only as long as needed for that.
+Email to addresses at grayscot.com is forwarded by Cloudflare to Gmail mailboxes run by Google, a US company ([Google privacy policy](https://policies.google.com/privacy)). We use your message and address to reply, and keep them only as long as needed for that.
 
 ## Links
 
@@ -60,7 +60,7 @@ Wir setzen keine eigenen Cookies und zeigen keine Werbung. Schriftarten werden v
 
 **Redaktion:** Die nur für Redakteure bestimmte Seite /admin lädt Software von unpkg.com und nutzt die Anmeldung über GitHub.
 
-**E-Mail:** Nachrichten an Adressen unter grayscot.com leitet Cloudflare an ein Gmail-Postfach von Google (USA) weiter ([Datenschutzerklärung von Google](https://policies.google.com/privacy?hl=de)). Wir verwenden Ihre Nachricht und Adresse zur Beantwortung und speichern sie nur so lange wie dafür nötig.
+**E-Mail:** Nachrichten an Adressen unter grayscot.com leitet Cloudflare an Gmail-Postfächer von Google (USA) weiter ([Datenschutzerklärung von Google](https://policies.google.com/privacy?hl=de)). Wir verwenden Ihre Nachricht und Adresse zur Beantwortung und speichern sie nur so lange wie dafür nötig.
 
 **Links:** Für verlinkte Websites gelten deren eigene Regeln.
 
