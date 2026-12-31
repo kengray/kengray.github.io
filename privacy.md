@@ -30,7 +30,7 @@ We set no cookies of our own, and we show no advertising. Fonts are served from 
 
 **Transfers outside the EU.** GitHub, Cloudflare and Google are based in the USA. Their statements linked above describe the safeguards they rely on.
 
-**Editors.** The editing page at /admin, used only by the site's editors, loads software from unpkg.com and signs in through GitHub.
+**Editors.** The editing page at /admin, used only by the site's editors, loads software from unpkg.com and signs in through GitHub, using a small sign-in service that runs on Cloudflare.
 
 ## If you email us
 
@@ -62,7 +62,7 @@ Wir setzen keine eigenen Cookies und zeigen keine Werbung. Schriftarten werden v
 
 **Übermittlung in Drittländer:** GitHub, Cloudflare und Google sitzen in den USA. Die oben verlinkten Erklärungen nennen die jeweiligen Garantien.
 
-**Redaktion:** Die nur für Redakteure bestimmte Seite /admin lädt Software von unpkg.com und nutzt die Anmeldung über GitHub.
+**Redaktion:** Die nur für Redakteure bestimmte Seite /admin lädt Software von unpkg.com und nutzt die Anmeldung über GitHub, mithilfe eines kleinen Anmeldedienstes, der bei Cloudflare läuft.
 
 **E-Mail:** Nachrichten an Adressen unter grayscot.com leitet Cloudflare an Gmail-Postfächer von Google (USA) weiter ([Datenschutzerklärung von Google](https://policies.google.com/privacy?hl=de)). Wir verwenden Ihre Nachricht und Adresse zur Beantwortung und speichern sie nur so lange wie dafür nötig.
 
