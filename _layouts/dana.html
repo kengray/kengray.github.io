@@ -4,9 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Dana — Fibre Crafts &amp; Sweet Lies and Lullabies</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Karla:wght@400;500;700&family=Caveat:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{{ '/fonts/dana.css' | relative_url }}">
 <style>
   :root{
     --ink: #221d17;
@@ -369,6 +367,7 @@
     {% endfor %}
   </div>
   <p class="fine">Dana &middot; built with a needle in one hand and a plectrum in the other &middot; v{{ site.version }}</p>
+  <p class="fine"><a href="/privacy.html">Privacy / Datenschutz</a>{% if site.impressum_ready %} &middot; <a href="/impressum.html">Impressum</a>{% endif %}</p>
 </footer>
 
 </body>
