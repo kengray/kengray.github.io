@@ -14,7 +14,7 @@ This notice covers grayscot.com, including the pages under grayscot.com/laroche-
 
 ## Who is responsible
 
-Ken Gray, Neustadt an der Donau, Germany. Email: <{{ site.legal_email }}>
+Kenneth Gray, Neustadt an der Donau, Germany. Email: <{{ site.legal_email }}>
 
 ## What happens when you visit
 
@@ -48,7 +48,7 @@ You may ask for access, correction, deletion or restriction of your data, and fo
 
 Diese Erklärung gilt für grayscot.com einschließlich der Seiten unter grayscot.com/laroche-bluegrass-2026/.
 
-**Verantwortlich:** Ken Gray, Neustadt an der Donau. E-Mail: <{{ site.legal_email }}>
+**Verantwortlich:** Kenneth Gray, Neustadt an der Donau. E-Mail: <{{ site.legal_email }}>
 
 **Hosting:** Die Website liegt bei GitHub Pages (GitHub, Inc., USA) und wird von dort ausgeliefert. GitHub verarbeitet technische Daten wie Ihre IP-Adresse, um die Seiten auszuliefern und zu schützen, und gibt an, IP-Adressen von Besuchern aus Sicherheitsgründen zu protokollieren. Näheres in der oben verlinkten Datenschutzerklärung von GitHub.
 

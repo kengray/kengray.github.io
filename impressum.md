@@ -10,7 +10,7 @@ permalink: /impressum.html
 
 Angaben gemäß § 18 Abs. 1 MStV
 
-Ken Gray  
+Kenneth Gray  
 Umbertshausener Weg 1A  
 93333 Neustadt an der Donau  
 Germany
