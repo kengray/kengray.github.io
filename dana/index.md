@@ -81,7 +81,7 @@ bluegrass_text_2: This is the spot to add your own festival photos, favourite ba
 contact_intro: Commissions, gig enquiries, or just to talk fabric and fiddle tunes.
 social_links:
   - label: Email
-    url: mailto:dana@example.com
+    url: mailto:dana@grayscot.com
   - label: Instagram
     url: '#'
   - label: Bandcamp
