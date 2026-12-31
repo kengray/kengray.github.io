@@ -1,6 +1,6 @@
 ---
 heading: Get in Touch
-email: ken.gray@verilab.com
+email: ken@grayscot.com
 auto_heading: true
 layout: default
 permalink: /contact.html
