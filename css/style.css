@@ -411,6 +411,13 @@ a:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; border-ra
   .hero { padding: 2rem 1rem 0; }
 }
 
+/* --- Phone menu: wraps, with larger tap targets --- */
+@media (max-width: 600px) {
+  .nav { flex-wrap: wrap; gap: 0.25rem; padding: 0.75rem 0.5rem 0; }
+  .nav-link { display: flex; align-items: center; justify-content: center; min-height: 44px; min-width: 44px; padding: 0 0.45rem; letter-spacing: 0.08em; }
+  .nav-link.active { border-bottom: 0; padding-bottom: 0; text-decoration: underline; text-decoration-color: var(--gold); text-underline-offset: 6px; }
+}
+
 /* --- Reduced motion --- */
 @media (prefers-reduced-motion: reduce) {
   .card, .album-card { transition: none; }

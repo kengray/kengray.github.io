@@ -16,11 +16,6 @@ cards:
     body: If you've found your way here, you probably already know how to reach us. But just in case.
     link: /contact.html
     link_text: Contact us
-  - icon: '&#9993;'
-    title: This is a test card
-    body: This is a test
-    link: /test.html
-    link_text: This is a test
 home: true
 layout: default
 ---

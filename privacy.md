@@ -18,7 +18,9 @@ Ken Gray, Neustadt an der Donau, Germany. Email: <{{ site.legal_email }}>
 
 ## What happens when you visit
 
-**Hosting.** The site is hosted on GitHub Pages (GitHub, Inc., USA) and delivered through Cloudflare (Cloudflare, Inc., USA). Both process technical data such as your IP address in order to deliver the pages and keep them secure. GitHub states that it logs visitors' IP addresses for security purposes. See the [GitHub privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement) and the [Cloudflare privacy policy](https://www.cloudflare.com/privacypolicy/).
+**Hosting.** The site is hosted on and delivered by GitHub Pages (GitHub, Inc., USA). GitHub processes technical data such as your IP address in order to deliver the pages and keep them secure, and states that it logs visitors' IP addresses for security purposes. See the [GitHub privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
+
+**Domain and email.** Cloudflare, Inc. (USA) manages our domain name and forwards email sent to @grayscot.com addresses. It does not deliver the web pages. See the [Cloudflare privacy policy](https://www.cloudflare.com/privacypolicy/).
 
 **Visitor statistics.** We count visits with [GoatCounter](https://www.goatcounter.com/privacy). It records things such as the page viewed, referring site, browser, screen size and country. It sets no cookies and does not store your IP address. A temporary hash, used to recognise a single visit, is held in memory for up to 8 hours.
 
@@ -26,7 +28,7 @@ We set no cookies of our own, and we show no advertising. Fonts are served from 
 
 **Legal basis.** Our legitimate interest in running a secure website and knowing roughly how it is used (Art. 6(1)(f) GDPR).
 
-**Transfers outside the EU.** GitHub and Cloudflare are based in the USA. Their statements linked above describe the safeguards they rely on.
+**Transfers outside the EU.** GitHub, Cloudflare and Google are based in the USA. Their statements linked above describe the safeguards they rely on.
 
 **Editors.** The editing page at /admin, used only by the site's editors, loads software from unpkg.com and signs in through GitHub.
 
@@ -48,7 +50,9 @@ Diese Erklärung gilt für grayscot.com einschließlich der Seiten unter graysco
 
 **Verantwortlich:** Ken Gray, Neustadt an der Donau. E-Mail: <{{ site.legal_email }}>
 
-**Hosting:** Die Website liegt bei GitHub Pages (GitHub, Inc., USA) und wird über Cloudflare (Cloudflare, Inc., USA) ausgeliefert. Beide verarbeiten technische Daten wie Ihre IP-Adresse, um die Seiten auszuliefern und zu schützen. GitHub gibt an, IP-Adressen von Besuchern aus Sicherheitsgründen zu protokollieren. Näheres in den oben verlinkten Datenschutzerklärungen.
+**Hosting:** Die Website liegt bei GitHub Pages (GitHub, Inc., USA) und wird von dort ausgeliefert. GitHub verarbeitet technische Daten wie Ihre IP-Adresse, um die Seiten auszuliefern und zu schützen, und gibt an, IP-Adressen von Besuchern aus Sicherheitsgründen zu protokollieren. Näheres in der oben verlinkten Datenschutzerklärung von GitHub.
+
+**Domain und E-Mail-Weiterleitung:** Cloudflare, Inc. (USA) verwaltet unseren Domainnamen und leitet E-Mails an Adressen unter @grayscot.com weiter. Die Webseiten werden nicht über Cloudflare ausgeliefert. Näheres in der oben verlinkten Datenschutzerklärung von Cloudflare.
 
 **Besucherstatistik:** Wir zählen Besuche mit GoatCounter. Erfasst werden u. a. aufgerufene Seite, verweisende Website, Browser, Bildschirmgröße und Land. Es werden keine Cookies gesetzt und keine IP-Adressen gespeichert. Ein vorübergehender Hashwert zur Erkennung eines Besuchs bleibt bis zu 8 Stunden im Arbeitsspeicher.
 
@@ -56,7 +60,7 @@ Wir setzen keine eigenen Cookies und zeigen keine Werbung. Schriftarten werden v
 
 **Rechtsgrundlage:** unser berechtigtes Interesse an einem sicheren Betrieb und einer groben Nutzungsstatistik (Art. 6 Abs. 1 lit. f DSGVO).
 
-**Übermittlung in Drittländer:** GitHub und Cloudflare sitzen in den USA. Die oben verlinkten Erklärungen nennen die jeweiligen Garantien.
+**Übermittlung in Drittländer:** GitHub, Cloudflare und Google sitzen in den USA. Die oben verlinkten Erklärungen nennen die jeweiligen Garantien.
 
 **Redaktion:** Die nur für Redakteure bestimmte Seite /admin lädt Software von unpkg.com und nutzt die Anmeldung über GitHub.
 
